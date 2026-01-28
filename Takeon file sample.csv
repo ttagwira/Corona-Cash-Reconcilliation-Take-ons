@@ -1,0 +1,6 @@
+POSTING DATE,TERMINAL,RRN,STAN,NARRATION,CARD NUMER,VALUE DATE,DEBIT AMOUNT, CREDIT AMOUNT ,
+yyyymmdd e.g 20260101,Terminal ID or FT ID,Retrieval reference number,System Trace audit number,Transaction Narration,eg '555555******5432,yyyymmdd e.g 20260101,number as int or string, number as int or string ,
+,,,,,,,,,
+Totals (final line with total),,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
